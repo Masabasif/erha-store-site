@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://erha.store/sitemap.xml
